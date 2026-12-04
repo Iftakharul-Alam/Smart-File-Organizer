@@ -1,0 +1,24 @@
+Smart File Organizer
+Technology: Python 3.10+, Tkinter, pathlib, shutil, JSON, threading
+
+Features
+- Automatic file organization: Sort images, videos, documents, audio, archives, code files, and more.
+- Modern desktop GUI: Select folders and control organization using buttons.
+- Smart categorization: Detect file categories from extensions.
+- Preview mode: See what will happen before moving files.
+- Duplicate filename protection: Automatically rename files to avoid overwriting.
+- Undo: Reverse the most recent completed organization operation.
+- Folder monitoring: Automatically organize new files at configurable intervals.
+- Activity logs: Record file movements and errors.
+- Date-based organization: Optionally organize files into year/month subfolders.
+- Cross-platform: Designed for Windows, macOS, and Linux.
+
+How to run the software
+1. Download and extract the ZIP file.
+2. Install Python 3.10 or newer if it isn't already installed.
+3. Open a terminal in the extracted project folder.
+4. Execute:
+
+Bash
+python smart_file_organizer.py
+
